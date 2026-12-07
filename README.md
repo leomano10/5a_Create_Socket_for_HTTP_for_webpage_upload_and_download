@@ -480,12 +480,11 @@ footer {
 ---
 
 ## 📸 OUTPUT
-```
+
 
 <img width="1917" height="1072" alt="Screenshot 2026-11-27 104023" src="https://github.com/user-attachments/assets/2a49b55f-fbd0-470d-8f05-21cac75893b0" />
 
 
-```
 
 
 
