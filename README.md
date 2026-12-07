@@ -481,6 +481,9 @@ footer {
 
 ## 📸 OUTPUT
 
+<img width="1912" height="1025" alt="image" src="https://github.com/user-attachments/assets/2f709349-c606-4002-aafa-e21ca7fe996a" />
+
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/aa3166ef-299e-40a3-98d4-d5de6ac1ef17" />
 
 <img width="1917" height="1072" alt="Screenshot 2026-11-27 104023" src="https://github.com/user-attachments/assets/2a49b55f-fbd0-470d-8f05-21cac75893b0" />
 
